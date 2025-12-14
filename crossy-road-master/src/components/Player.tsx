@@ -5,7 +5,7 @@ import { useThree, useFrame } from "@react-three/fiber";
 import { DirectionalLight } from "./DirectionalLight";
 import usePlayerAnimation from "../hooks/usePlayerAnimation";
 import { setRef } from "../stores/player";
-
+//preset
 function VoxelDuck() {
   const bodyColor = "#ffdb00";
   const beakColor = "#ff8c00";
